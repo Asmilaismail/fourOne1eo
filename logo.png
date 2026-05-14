@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOURoneEO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class=body1>
+
+        <div class="navbar">
+            <img src="logo.png" class="logo">
+            <a href="index.html" class="btn">Beranda</a>
+            <a href="paket.html" class="btn">Paket</a>
+       </div>
+
+    <section class="hero">
+        <div class="overlay">
+            <h1>FOURone <br> EVENT organizer</h1>
+            <p>“<b>FOURoneEO</b> Mewujudkan setiap momen berharga menjadi sebuah hal yang tak terlupakan”</p>
+            <h4>“We Create, You Celebrate.”</h4>
+        </div>
+    </section>
+
+<!-- Tentang Kami + Spesial Diskon -->
+<section class="about-menu">
+  <div class="container">
+
+    <!-- Tentang Kami -->
+    <div class="tentang-box">
+      <h2>TENTANG KAMI</h2>
+
+      <section class="tentang-content">
+        <img src="tentangkami.png" alt="Restoran">
+        <div>
+          <p>
+            FOURoneEO hadir untuk segala bentuk cinta 
+            dan harapan dalam bentuk suasa indah 
+            yang membuat setiap moment menjadi istimewa 
+            dengan karya.
+          </p>
+        </div>
+      </section>
+    </div>
+
+    <!-- Informasi -->
+    <section class="info">
+      <div>
+        <h2>Informasi</h2>
+        <div>
+          <p>
+            Pemasanan di lakukan maksimal h-sebulan acara,
+            pelunasan pertama di lakukan dengan 40% uang muka,
+            kami tidak menerima pemesanan dengan jangka waktu
+            acara yang mepet.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</section>
+
+<section class="portfolio-preview">
+  <div class="container2">
+    <h2>Hasil Acara Kami</h2>
+    <p>Lihat bagaimana kami mewujudkan momen spesial pelanggan kami</p>
+  </div>
+
+  <a href="portofolio.html" class="btn3">Lihat Portfolio</a>
+</section>
+
+<!-- Spesial Paket -->
+<section class="paket">
+  <div class="menu1-box">
+    <h2>SPESIAL PAKET</h2>
+    <h3>Potongan Harga 30%</h3>
+
+    <div class="menu-container">
+
+      <div class="card">
+        <img src="hbd.png" alt="">
+        <h3>Birthday Party</h3>
+        <p>Premium Paket</p>
+      </div>
+
+      <div class="card">
+        <img src="nikah.png" alt="">
+        <h3>Wedding Party</h3>
+        <p>Standart Paket</p>
+      </div>
+
+      <div class="card">
+        <img src="acara.png" alt="">
+        <h3>Gathering Paket</h3>
+        <p>Standar Paket</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Footer Info -->
+<section class="info-footer">
+
+  <div class="info-box">
+    <h3>📍 Lokasi</h3>
+    <p>Jl. Sultan Alauddin</p>
+  </div>
+
+  <div class="info-box">
+    <h3>🕒 Jam Operasional</h3>
+    <p>Buka Setiap Hari<br>10.00 - 23.00 WIB</p>
+  </div>
+
+  <div class="info-box">
+    <h3>📱 Media Sosial</h3>
+    <p>@FOR1EO / 📞:0812-3456-7890</p>
+  </div>
+
+</section>
+
+</body> 
+</html>

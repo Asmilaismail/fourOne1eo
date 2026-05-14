@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="body6">
+    <div class="navbar">
+        <img src="logo.png" class="logo">
+        <a href="index.html" class="btn">Beranda</a>
+        <a href="paket.html" class="btn">Paket</a>
+    </div>
+    <section class="portfolio">
+  <h2>Hasil Acara Kami</h2>
+
+  <div class="portfolio-grid">
+
+    <div class="portfolio-item">
+      <img src="porto1.png" alt="">
+    </div>
+
+    <div class="portfolio-item">
+      <img src="porto2.png" alt="">
+    </div>
+
+    <div class="portfolio-item">
+      <img src="porto3.png" alt="">
+    </div>
+
+    <div class="portfolio-item">
+      <img src="porto4.png" alt="">
+    </div>
+
+    <div class="portfolio-item">
+      <img src="porto5.png" alt="">
+    </div>
+
+    <div class="portfolio-item">
+      <img src="porto6.png" alt="">
+    </div>
+
+    <div class="portfolio-item">
+      <img src="porto7.png" alt="">
+    </div>
+
+    <div class="portfolio-item">
+      <img src="porto8.png" alt="">
+    </div>
+
+    <div class="portfolio-item">
+      <img src="porto9.png" alt="">
+    </div>
+
+    <div class="portfolio-item">
+      <img src="porto10.png" alt="">
+    </div>
+
+    <div class="portfolio-item">
+      <img src="porto11.png" alt="">
+    </div>
+
+    <div class="portfolio-item">
+      <img src="porto12.png" alt="">
+    </div>
+
+    <div class="portfolio-item">
+      <img src="porto13.png" alt="">
+    </div>
+
+    <div class="portfolio-item">
+      <img src="porto14.png" alt="">
+    </div>
+
+    <div class="portfolio-item">
+      <img src="porto15.png" alt="">
+    </div>
+
+  </div>
+</section>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pemesanan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="body3">
+      <img src="logo.png" class="logo">
+    <!--navbar menu-->
+       <div class="navbar">
+            <a href="index.html" class="btn">Beranda</a>
+            <a href="paket.html" class="btn">paket</a>
+       </div>
+
+    <div class="layout">
+
+    <div class="container3">
+  <h2>Reservasi Meja</h2>
+
+  <form action="berhasil.html">
+    
+  <div class="kiri">
+    <input type="text" placeholder="Nama" required>
+    <input type="number" placeholder="Jumlah Orang" required>
+    <input type="date" required>
+    <input type="time" required>
+  </div>
+
+  <!-- TENGAH -->
+  <div class="tengah">
+    <p><b>Pilih Paket</b></p>
+
+    <div class="meja-grid">
+      
+      <label>
+        <input type="radio" name="meja" required>
+        <div class="meja">Basic</div>
+      </label>
+
+      <label>
+        <input type="radio" name="meja">
+        <div class="meja">Standard</div>
+      </label>
+
+      <label>
+        <input type="radio" name="meja">
+        <div class="meja">Premium</div>
+      </label>
+
+    </div>
+  </from>
+
+
+    <div class="detail-paket">
+
+      <p>Basic : maksimal 30 tamu</p>
+
+      <p>Standard : maksimal 60 tamu</p>
+
+      <p>Premium : maksimal 100 tamu</p>
+
+      <br>
+
+      <p class="highlight">
+        Tambahan tamu dikenakan biaya
+        Rp75.000 / orang
+      </p>
+
+    </div>
+
+<form action="berhasil.html">
+  <button type="submit">Pesan Sekarang</button>
+</form>
+
+</div>
+</body>
+</html>
